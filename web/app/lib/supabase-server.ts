@@ -1,2 +1,8 @@
 // Server-side Supabase (we'll fill this later)
-export {};
+import { createClient } from "@supabase/supabase-js";
+
+export const supabaseAdmin = createClient(
+  process.env.NEXT_PUBLIC_SUPABASE_URL!,
+  process.env.SUPABASE_SERVICE_ROLE!,          // NEVER use in client code
+  { auth: { persistSession: false } }
+);
