@@ -1,0 +1,9 @@
+{
+  "tailwindCSS.root": ["web"],
+  "tailwindCSS.experimental.configFile": "web/tailwind.config.cjs",
+
+  // optional: quiet the red squiggles from the built-in CSS linter
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore"
+}
